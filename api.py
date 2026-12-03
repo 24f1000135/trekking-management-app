@@ -7,6 +7,9 @@ from models import db, User, Trek, Booking
 
 api = Blueprint("api", __name__, url_prefix="/api")
 
+@api.route("/health", methods=['GET'])
+def health():
+    return jsonify({"status": "ok"}), 200
 
 def make_token(user):
     serializer = URLSafeTimedSerializer(current_app.config['SECRET_KEY'])
