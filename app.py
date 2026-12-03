@@ -5,12 +5,14 @@ from auth import auth
 from admin import admin
 from staff import staff
 from trekker import trekker
+import os
+from api import api
 
 app = Flask(__name__, template_folder="templates")
 
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///trekkingapp.sqlite3'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
-app.config['SECRET_KEY'] = 'trekkingmanagemntapp'
+app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'trek1234-trek4567-secret-key')
 
 db.init_app(app)
 
@@ -18,6 +20,7 @@ app.register_blueprint(auth)
 app.register_blueprint(admin)
 app.register_blueprint(staff)
 app.register_blueprint(trekker)
+app.register_blueprint(api)
 
 if __name__ == "__main__":
     with app.app_context():
