@@ -185,9 +185,7 @@ curl.exe -s http://127.0.0.1:5000/api/treks -H "Authorization: Bearer <YOUR_TOKE
 
 ## Screenshots
 
-> Add your screenshots to a `screenshots/` folder in the repository and update the filenames below:
-
-- **Admin Dashboard:** ![Admin Dashboard](screenshots/admin-dashboard.png)
-- **Staff Dashboard:** ![Staff Dashboard](screenshots/staff-dashboard.png)
-- **Trekker Dashboard:** ![Trekker Dashboard](screenshots/trekker-dashboard.png)
-- **Docker Container:** ![Docker Container](screenshots/docker.png)
+- **Admin Dashboard:** ![Admin Dashboard](static/screenshots/admin-dashboard.png)
+- **Staff Dashboard:** ![Staff Dashboard](static/screenshots/staff-dashboard.png)
+- **Trekker Dashboard:** ![Trekker Dashboard](static/screenshots/trekker-dashboard.png)
+- **Docker Container:** ![Docker Container](static/screenshots/docker.png)
